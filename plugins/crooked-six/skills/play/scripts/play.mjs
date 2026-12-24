@@ -4,7 +4,7 @@ import { homedir } from "node:os";
 import { join } from "node:path";
 
 const P = JSON.parse(readFileSync(new URL("./puzzles.json", import.meta.url)));
-const SITE = "https://seifheakal.github.io/crooked-six/", START = Date.UTC(2026, 11, 21), N = 6;
+const SITE = "https://crooked-six.reedfeather.workers.dev/", START = Date.UTC(2026, 11, 21), N = 6;
 const now = process.env.CROOKED_SIX_DATE ? new Date(process.env.CROOKED_SIX_DATE + "T12:00:00") : new Date();
 const day = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - START) / 864e5), no = day + 1;
 const [REG, GIV] = P[((day % P.length) + P.length) % P.length]; // ten years of puzzles, in the same order as the website

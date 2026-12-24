@@ -1,11 +1,11 @@
 {
   "name": "crooked-six",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A free daily 6x6 crooked sudoku, played in the chat",
   "author": {
     "name": "seifheakal"
   },
-  "homepage": "https://seifheakal.github.io/crooked-six/",
+  "homepage": "https://crooked-six.reedfeather.workers.dev/",
   "keywords": [
     "game",
     "puzzle",
