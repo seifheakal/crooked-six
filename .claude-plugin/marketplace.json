@@ -1,0 +1,14 @@
+{
+  "name": "crooked-six",
+  "owner": {
+    "name": "seifheakal"
+  },
+  "plugins": [
+    {
+      "name": "crooked-six",
+      "source": "./plugins/crooked-six",
+      "description": "A free daily 6x6 crooked sudoku, played in the chat"
+    }
+  ],
+  "description": "Crooked Six, a free daily 6x6 crooked sudoku"
+}

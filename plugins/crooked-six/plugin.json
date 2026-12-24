@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "crooked-six",
+  "version": "1.0.0",
+  "description": "A free daily 6x6 crooked sudoku, played in the chat"
+}
